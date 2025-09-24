@@ -6,8 +6,6 @@ public class AvaliableMail {
         int count = 0;
         char at= '@';
 
-        
-
         if(s==null||s.startsWith("@")||!s.endsWith(".com")||s.isBlank())
             return false;
 
